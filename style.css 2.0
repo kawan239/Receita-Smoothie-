@@ -1,0 +1,36 @@
+*{
+    box-sizing: border-box;
+    
+}
+
+header{
+    text-align: center;
+    font-size: 27px;
+    background: #DDAA6A;
+    padding: 10px ;
+    color: rgb(138, 67, 2);
+}
+main{
+    width: 80%;
+    margin: 35px auto 0 auto;
+}
+img{
+    margin: 20px 0 20px 0 ;
+    width: 80%;
+}
+h1{
+    font-size: 25px;
+    text-align: center;
+    color: #7a582f;
+}
+p{
+    text-align: justify;
+}
+footer{
+    text-align: center;
+    font-size: 13px;
+    margin: 30px;
+}
+strong{
+    color: #8B4F3B;
+}
